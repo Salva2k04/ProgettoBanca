@@ -1,0 +1,45 @@
+<template>
+    <lightning-card title="Loan Calculator">
+        <div class="slds-p-around_medium">
+
+            <lightning-input
+                type="number"
+                label="Capitale Richiesto"
+                value={loanAmount}
+                onchange={handleLoanAmountChange}>
+            </lightning-input>
+
+            <lightning-input
+                type="number"
+                label="Tasso di Interesse (%)"
+                value={interestRate}
+                onchange={handleInterestRateChange}>
+            </lightning-input>
+
+            <lightning-input
+                type="number"
+                label="Durata (Mesi)"
+                value={durationMonths}
+                onchange={handleDurationMonthsChange}>
+            </lightning-input>
+
+            <div class="slds-m-top_medium">
+                <lightning-button
+                    label="Calcola"
+                    variant="brand"
+                    onclick={calculateInstallment}>
+                </lightning-button>
+            </div>
+
+            <template if:true={monthlyPayment}>
+                <div class="slds-m-top_medium">
+                    <p>
+                        <strong>Rata Mensile Stimata:</strong>
+                        € {monthlyPayment}
+                    </p>
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

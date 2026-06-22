@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specific_For_Person_Account</fullName>
+    <fields>Name</fields>
+    <fields>PersonEmail</fields>
+    <fields>Phone</fields>
+    <label>Specific For Person Account</label>
+</CompactLayout>

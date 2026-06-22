@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Limite_Caratteri_taxcode</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(TaxCode__c)),
+    NOT(REGEX(TaxCode__c, &quot;^[a-zA-Z0-9]{16}$&quot;))
+)</errorConditionFormula>
+    <errorMessage>Attenzione! non ci devono essere spazi o caratteri speciali</errorMessage>
+</ValidationRule>

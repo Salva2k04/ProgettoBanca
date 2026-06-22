@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TotalExposure__c</fullName>
+    <label>TotalExposure</label>
+    <summarizedField>LoanRequest__c.Amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>LoanRequest__c.Status__c</field>
+        <operation>equals</operation>
+        <value>Approved</value>
+    </summaryFilterItems>
+    <summaryForeignKey>LoanRequest__c.Account__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <type>Summary</type>
+</CustomField>
